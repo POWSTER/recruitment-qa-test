@@ -1,0 +1,27 @@
+$bp-tablet: 768px;
+$bp-desktop: 1100px;
+
+$color-page: #1f0d0c;
+$color-card: #461518;
+$color-divider: #703639;
+$color-footer: #0d0d0d;
+$color-faq-card: #231f20;
+
+$color-red: #e4022b;
+$color-red-dark: #bd0526;
+$color-red-darker: #a0041f;
+
+$color-white: #fff;
+$color-faq-text: #bfbfbf;
+$color-faq-link: #e4002b;
+$color-focus: #ffd357;
+$color-error: #ffb3c0;
+$color-placeholder: #ffffffaa;
+$color-hover-overlay: #ffffff40;
+$color-muted: #ffffff99;
+
+$color-polaroid-paper: #e9e2cf;
+$color-polaroid-frame-from: #3a1d1c;
+$color-polaroid-frame-to: #1b0b0a;
+
+$text-inputs: "input:where(:not([type='checkbox']):not([type='radio']):not([type='file']):not([type='hidden']):not([type='range']))";
